@@ -1,0 +1,4 @@
+Dizi eleman 1
+Dizi eleman 2
+dizi eleman 3, 
+dizi ELEMAN 4
